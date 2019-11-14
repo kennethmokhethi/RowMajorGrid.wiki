@@ -1,0 +1,2 @@
+Welcome to the RowMajorGrid wiki!
+This is a software that uses the row major grid principles.Operator overloading has been implemented to archive certain tasks.The data is the saved in a text file and also as binary files.Later templates will be implemented.
